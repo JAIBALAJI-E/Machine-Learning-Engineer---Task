@@ -1,0 +1,16 @@
+{
+  "n_train": 47323,
+  "n_rounds": 390,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "trend_per_year": 0.07164251674873945,
+  "december_inputs": {
+    "lane_loads": 44,
+    "quote_signal_used": 1.987355
+  }
+}

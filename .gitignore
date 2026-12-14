@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+outputs/model.joblib
+.DS_Store
+# Raw assessment data is not redistributed; place the provided files in data/
+data/train_test.csv
+data/validation.csv
+data/validation_predictions_template.csv
+# older copies of the report (the submitted report lives at the repo root)
+reports/Freight_Rate_Report.docx
+reports/Freight_Rate_Report.pdf

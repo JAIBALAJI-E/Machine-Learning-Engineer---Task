@@ -1,0 +1,41 @@
+{
+  "best_rounds": 390,
+  "random_kfold": {
+    "MAE": 33.26777028956944,
+    "RMSE": 48.62522022727527,
+    "MAPE_%": 1.4525229205450387,
+    "MedAPE_%": 1.2028053073322842,
+    "Bias_%": -0.0364280135950823,
+    "n": 9464.6
+  },
+  "unseen_city": {
+    "held_out_cities": [
+      "Bakersfield",
+      "Hartford",
+      "Memphis",
+      "New York",
+      "San Antonio",
+      "Toledo",
+      "Tulsa",
+      "Washington"
+    ],
+    "test_loads": 2477,
+    "cities_seen_in_training": {
+      "MAE": 36.217800756130856,
+      "RMSE": 52.990692300236134,
+      "MAPE_%": 1.539229096705789,
+      "MedAPE_%": 1.2612559703443351,
+      "Bias_%": -0.4551438068836178,
+      "n": 2477
+    },
+    "cities_unseen_in_training": {
+      "MAE": 39.13764535100672,
+      "RMSE": 57.756672983716896,
+      "MAPE_%": 1.687030794962073,
+      "MedAPE_%": 1.3323628003580477,
+      "Bias_%": -0.6509472664390614,
+      "n": 2477
+    }
+  },
+  "outliers_flagged": 677
+}
